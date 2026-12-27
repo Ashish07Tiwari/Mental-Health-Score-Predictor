@@ -5,6 +5,9 @@ import pandas as pd
 from src.exception import CustomException
 from src.logger import logging
 
+from src.Components.data_transformation import DataTransformer
+from src.Components.data_transformation import DataTransformerConfig
+
 from sklearn.model_selection import train_test_split
 from dataclasses import dataclass
 
@@ -21,7 +24,7 @@ class DataIngestion:
     def initiate_data_ingestion(self):
         logging.info('Entering the data ingestion process')
         try:
-            dataset = pd.read_csv('Notebook\Student Social Media And Mental Health Impact.csv')
+            dataset = pd.read_csv('Notebook\data.csv')
             logging.info('Reading the dataset as dataframe.')
 
             os.makedirs(os.path.dirname(self.ingestion_config.train_data_path), exist_ok= True)
@@ -46,3 +49,6 @@ class DataIngestion:
 if __name__ == '__main__':
     data_ingestion = DataIngestion()
     train_data, test_data = data_ingestion.initiate_data_ingestion()
+
+    data_transformer = DataTransformer()
+    train_df, test_df, _ = data_transformer.initiate_data_transformer(train_data, test_data)

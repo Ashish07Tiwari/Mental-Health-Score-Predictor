@@ -1,0 +1,7 @@
+[2026-12-27 15:25:38,910] 25 root - INFO - Entering the data ingestion process
+[2026-12-27 15:25:38,919] 28 root - INFO - Reading the dataset as dataframe.
+[2026-12-27 15:25:38,963] 34 root - INFO - Train-Test split initiated
+[2026-12-27 15:25:39,020] 39 root - INFO - Ingestion of the dataset is completed.
+[2026-12-27 15:25:39,055] 65 root - INFO - Read train and test data
+[2026-12-27 15:25:39,055] 66 root - INFO - Loading the preprocessor object
+[2026-12-27 15:25:39,060] 77 root - INFO - Applying preprocessing on train and test data
