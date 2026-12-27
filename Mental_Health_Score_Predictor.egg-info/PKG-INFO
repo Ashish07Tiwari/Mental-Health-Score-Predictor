@@ -11,6 +11,7 @@ Requires-Dist: scikit-learn
 Requires-Dist: dill
 Requires-Dist: joblib
 Requires-Dist: fastapi
+Requires-Dist: streamlit
 Dynamic: author
 Dynamic: author-email
 Dynamic: requires-dist

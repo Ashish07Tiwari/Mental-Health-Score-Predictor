@@ -5,3 +5,14 @@ Mental_Health_Score_Predictor.egg-info/SOURCES.txt
 Mental_Health_Score_Predictor.egg-info/dependency_links.txt
 Mental_Health_Score_Predictor.egg-info/requires.txt
 Mental_Health_Score_Predictor.egg-info/top_level.txt
+src/__init__.py
+src/exception.py
+src/logger.py
+src/utils.py
+src/Components/__init__.py
+src/Components/data_ingestion.py
+src/Components/data_transformation.py
+src/Components/model_trainer.py
+src/Pipelines/__init__.py
+src/Pipelines/predict_pipeline.py
+src/Pipelines/train_pipeline.py
