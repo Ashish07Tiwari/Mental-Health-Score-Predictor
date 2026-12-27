@@ -1,0 +1,14 @@
+[2026-12-27 22:23:58,293] 28 root - INFO - Entering the data ingestion process
+[2026-12-27 22:23:58,333] 31 root - INFO - Reading the dataset as dataframe.
+[2026-12-27 22:23:58,389] 37 root - INFO - Train-Test split initiated
+[2026-12-27 22:23:58,594] 42 root - INFO - Ingestion of the dataset is completed.
+[2026-12-27 22:23:58,661] 65 root - INFO - Read train and test data
+[2026-12-27 22:23:58,661] 66 root - INFO - Loading the preprocessor object
+[2026-12-27 22:23:58,667] 77 root - INFO - Applying preprocessing on train and test data
+[2026-12-27 22:23:58,907] 90 root - INFO - Saving preprocessor object
+[2026-12-27 22:23:58,912] 25 root - INFO - Starting Random Forest Model Training
+[2026-12-27 22:23:58,914] 32 root - INFO - X_train shape: (3998, 35)
+[2026-12-27 22:23:58,915] 33 root - INFO - X_test shape: (1000, 35)
+[2026-12-27 22:23:58,915] 35 root - INFO - Creating Random Forest Pipeline
+[2026-12-27 22:23:58,915] 40 root - INFO - Training random forest model
+[2026-12-27 22:24:17,173] 54 root - INFO - Performing Hyperparameter tuning

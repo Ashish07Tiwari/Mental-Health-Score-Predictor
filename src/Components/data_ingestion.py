@@ -8,6 +8,9 @@ from src.logger import logging
 from src.Components.data_transformation import DataTransformer
 from src.Components.data_transformation import DataTransformerConfig
 
+from src.Components.model_trainer import ModelTrainConfig
+from src.Components.model_trainer import ModelTrain
+
 from sklearn.model_selection import train_test_split
 from dataclasses import dataclass
 
@@ -52,3 +55,6 @@ if __name__ == '__main__':
 
     data_transformer = DataTransformer()
     train_df, test_df, _ = data_transformer.initiate_data_transformer(train_data, test_data)
+
+    model_trainer = ModelTrain()
+    print(model_trainer.initiate_model_trainer(train_df, test_df))
